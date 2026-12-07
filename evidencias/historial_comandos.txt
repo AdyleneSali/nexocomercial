@@ -1,0 +1,219 @@
+Dec 07 02:40:38 nexocomercial-srv sudo[12941]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/cp /etc/apt/sources.list /etc/apt/sources.list.bak
+Dec 07 02:40:38 nexocomercial-srv sudo[12963]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/nano /etc/apt/sources.list
+Dec 07 02:41:32 nexocomercial-srv sudo[13403]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 07 02:41:48 nexocomercial-srv sudo[13539]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt -o Acquire::Retries=5 -o Acquire::http::Timeout=30 full-upgrade -y
+Dec 07 02:49:30 nexocomercial-srv sudo[17297]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt -o Acquire::Retries=5 full-upgrade -y
+Dec 07 02:56:36 nexocomercial-srv sudo[20782]:     kali : TTY=pts/2 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/lsof -i -n -P
+Dec 07 02:56:56 nexocomercial-srv sudo[20966]:     kali : TTY=pts/2 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/lsof -i -n -P
+Dec 07 02:57:57 nexocomercial-srv sudo[21475]:     kali : TTY=pts/2 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/pkill -9 apt
+Dec 07 02:57:57 nexocomercial-srv sudo[21479]:     kali : TTY=pts/2 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/pkill -9 dpkg
+Dec 07 02:57:57 nexocomercial-srv sudo[21483]:     kali : TTY=pts/2 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/dpkg --configure -a
+Dec 07 03:00:30 nexocomercial-srv sudo[22711]:     kali : TTY=pts/2 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/pkill -9 apt
+Dec 07 03:00:35 nexocomercial-srv sudo[22765]:     kali : TTY=pts/2 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/pkill -9 dpkg
+Dec 07 03:04:46 nexocomercial-srv sudo[1846]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/dpkg --configure -a
+Dec 07 03:04:53 nexocomercial-srv sudo[1934]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install -y samba samba-common-bin
+Dec 07 03:06:09 nexocomercial-srv sudo[2545]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/groupadd ventas
+Dec 07 03:06:09 nexocomercial-srv sudo[2552]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/groupadd almacen
+Dec 07 03:06:09 nexocomercial-srv sudo[2559]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/groupadd direccion
+Dec 07 03:06:14 nexocomercial-srv sudo[2616]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash -G ventas ana.ventas
+Dec 07 03:06:15 nexocomercial-srv sudo[2624]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash -G almac luis.almacen
+Dec 07 03:06:15 nexocomercial-srv sudo[2628]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash -G direccion marta.direccion
+Dec 07 03:06:24 nexocomercial-srv sudo[2710]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd ana.ventas
+Dec 07 03:06:34 nexocomercial-srv sudo[2797]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd luis.almacen
+Dec 07 03:06:34 nexocomercial-srv sudo[2801]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd marta.direccion
+Dec 07 03:07:20 nexocomercial-srv sudo[3164]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mkdir -p /srv/nexo/publico /srv/nexo/ventas /srv/nexo/almacen /srv/nexo/direccion
+Dec 07 03:07:27 nexocomercial-srv sudo[3226]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chown root:root /srv/nexo/publico
+Dec 07 03:07:27 nexocomercial-srv sudo[3230]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 755 /srv/nexo/publico
+Dec 07 03:07:27 nexocomercial-srv sudo[3234]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chown root:ventas /srv/nexo/ventas
+Dec 07 03:07:27 nexocomercial-srv sudo[3238]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 770 /srv/nexo/ventas
+Dec 07 03:07:27 nexocomercial-srv sudo[3242]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chown root:almacen /srv/nexo/almacen
+Dec 07 03:07:27 nexocomercial-srv sudo[3246]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 770 /srv/nexo/almacen
+Dec 07 03:07:27 nexocomercial-srv sudo[3250]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chown root:direccion /srv/nexo/direccion
+Dec 07 03:07:27 nexocomercial-srv sudo[3254]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 700 /srv/nexo/direccion
+Dec 07 03:09:21 nexocomercial-srv sudo[4519]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash -G almac luis.almacen
+Dec 07 03:09:27 nexocomercial-srv sudo[4565]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd luis.almacen
+Dec 07 03:09:33 nexocomercial-srv sudo[4616]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd luis.almacen
+Dec 07 03:09:56 nexocomercial-srv sudo[4806]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/groupadd almacen
+Dec 07 03:10:14 nexocomercial-srv sudo[4954]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash -G almacen luis.almacen
+Dec 07 03:10:29 nexocomercial-srv sudo[5084]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd luis.almacen
+Dec 07 03:10:46 nexocomercial-srv sudo[5220]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/passwd luis.almacen
+Dec 07 03:11:40 nexocomercial-srv sudo[5660]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chown root:almacen /srv/nexo/almacen
+Dec 07 03:11:40 nexocomercial-srv sudo[5664]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 770 /srv/nexo/almacen
+Dec 07 03:11:48 nexocomercial-srv sudo[5743]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/smbpasswd -a ana.ventas
+Dec 07 03:11:58 nexocomercial-srv sudo[5822]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/smbpasswd -a ana.ventas
+Dec 07 03:12:08 nexocomercial-srv sudo[5909]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/smbpasswd -a marta.direccion
+Dec 07 03:13:04 nexocomercial-srv sudo[6357]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chown root:almacen /srv/nexo/almacen
+Dec 07 03:13:04 nexocomercial-srv sudo[6361]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 770 /srv/nexo/almacen
+Dec 07 03:13:18 nexocomercial-srv sudo[6472]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/smbpasswd -a ana.ventas
+Dec 07 03:13:26 nexocomercial-srv sudo[6543]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/smbpasswd -a luis.almacen
+Dec 07 03:13:34 nexocomercial-srv sudo[6614]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/smbpasswd -a marta.direccion
+Dec 07 03:14:36 nexocomercial-srv sudo[7130]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/smbpasswd -a luis.almacen
+Dec 07 03:14:49 nexocomercial-srv sudo[7241]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/pdbedit -L
+Dec 07 03:15:39 nexocomercial-srv sudo[7641]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chown root:almacen /srv/nexo/almacen
+Dec 07 03:15:39 nexocomercial-srv sudo[7645]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 770 /srv/nexo/almacen
+Dec 07 03:15:46 nexocomercial-srv sudo[7708]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/cp /etc/samba/smb.conf /etc/samba/smb.conf.bak
+Dec 07 03:15:46 nexocomercial-srv sudo[7712]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/nano /etc/samba/smb.conf
+Dec 07 03:16:30 nexocomercial-srv sudo[8073]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl restart smbd
+Dec 07 03:16:32 nexocomercial-srv sudo[8104]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl status smbd --no-pager
+Dec 07 03:17:43 nexocomercial-srv sudo[8679]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/nano /etc/samba/smb.conf
+Dec 07 03:18:51 nexocomercial-srv sudo[9224]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl restart smbd
+Dec 07 03:20:44 nexocomercial-srv sudo[10191]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/ls -l /srv/nexo/ventas
+Dec 07 03:23:22 nexocomercial-srv sudo[11476]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chown root:direccion /srv/nexo/direccion
+Dec 07 03:23:22 nexocomercial-srv sudo[11480]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 770 /srv/nexo/direccion
+Dec 07 03:23:42 nexocomercial-srv sudo[11638]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chown root:direccion /srv/nexo/direccion
+Dec 07 03:23:42 nexocomercial-srv sudo[11642]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 770 /srv/nexo/direccion
+Dec 07 03:24:54 nexocomercial-srv sudo[12244]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install -y cups cups-client
+Dec 07 03:25:40 nexocomercial-srv sudo[12975]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl enable --now cups
+Dec 07 03:25:46 nexocomercial-srv sudo[13249]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl is-enabled smbd
+Dec 07 03:25:52 nexocomercial-srv sudo[13303]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl enable smbd
+Dec 07 03:26:44 nexocomercial-srv sudo[13936]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install -y cups cups-client
+Dec 07 03:26:50 nexocomercial-srv sudo[13993]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl enable --now cups
+Dec 07 03:27:12 nexocomercial-srv sudo[14397]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/lpadmin -p impresora_prueba -E -v file:/tmp/salida_prueba.pdf -m everywhere
+Dec 07 03:27:55 nexocomercial-srv sudo[14745]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/nano /etc/cups/cups-files.conf
+Dec 07 03:28:30 nexocomercial-srv sudo[15031]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl restart cups
+Dec 07 03:28:31 nexocomercial-srv sudo[15038]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/lpadmin -p impresora_prueba -E -v file:/tmp/salida_prueba.pdf -m everywhere
+Dec 07 03:28:38 nexocomercial-srv sudo[15101]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/lpadmin -p impresora_prueba -E -v ipp://localhost/printers/impresora_prueba -m everywhere
+Dec 07 03:29:21 nexocomercial-srv sudo[15469]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/sed -i /^#\\?FileDevice/d /etc/cups/cups-files.conf
+Dec 07 03:29:21 nexocomercial-srv sudo[15481]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee -a /etc/cups/cups-files.conf
+Dec 07 03:29:47 nexocomercial-srv sudo[15694]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl restart cups
+Dec 07 03:29:53 nexocomercial-srv sudo[15751]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/lpadmin -p impresora_prueba -E -v file:/tmp/salida_prueba.pdf -m everywhere
+Dec 07 03:30:37 nexocomercial-srv sudo[16094]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/lpadmin -p impresora_prueba -E -v file:/tmp/salida_prueba.pdf -m raw
+Dec 07 03:33:38 nexocomercial-srv sudo[17529]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/cupsenable impresora_prueba
+Dec 07 03:33:38 nexocomercial-srv sudo[17533]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/cupsaccept impresora_prueba
+Dec 07 03:35:51 nexocomercial-srv sudo[18590]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install -y mariadb-server mariadb-client
+Dec 07 03:36:20 nexocomercial-srv sudo[19291]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl enable --now mariadb
+Dec 07 03:36:29 nexocomercial-srv sudo[19674]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -u root
+Dec 07 03:40:27 nexocomercial-srv sudo[21625]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install -y apache2
+Dec 07 03:40:48 nexocomercial-srv sudo[22210]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl enable --now apache2
+Dec 07 03:40:57 nexocomercial-srv sudo[22529]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /var/www/html/index.html
+Dec 07 03:41:05 nexocomercial-srv sudo[22600]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mkdir -p /var/www/nexocomercial
+Dec 07 03:41:05 nexocomercial-srv sudo[22604]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /var/www/nexocomercial/index.html
+Dec 07 03:41:12 nexocomercial-srv sudo[22668]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /etc/apache2/sites-available/nexocomercial.conf
+Dec 07 03:41:22 nexocomercial-srv sudo[22746]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/a2ensite nexocomercial.conf
+Dec 07 03:41:22 nexocomercial-srv sudo[22765]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/a2dissite 000-default.conf
+Dec 07 03:41:22 nexocomercial-srv sudo[22776]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/apache2ctl configtest
+Dec 07 03:41:22 nexocomercial-srv sudo[22783]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl reload apache2
+Dec 07 03:42:25 nexocomercial-srv sudo[23299]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /etc/apache2/sites-available/000-default.conf
+Dec 07 03:42:25 nexocomercial-srv sudo[23303]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/a2ensite 000-default.conf
+Dec 07 03:42:25 nexocomercial-srv sudo[23314]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/apache2ctl configtest
+Dec 07 03:42:25 nexocomercial-srv sudo[23321]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl reload apache2
+Dec 07 03:42:50 nexocomercial-srv sudo[23531]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /etc/apache2/conf-available/servername.conf
+Dec 07 03:42:50 nexocomercial-srv sudo[23535]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/a2enconf servername
+Dec 07 03:42:50 nexocomercial-srv sudo[23551]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/apache2ctl configtest
+Dec 07 03:42:50 nexocomercial-srv sudo[23561]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl reload apache2
+Dec 07 03:44:08 nexocomercial-srv sudo[24216]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /etc/apache2/sites-available/000-default.conf
+Dec 07 03:44:08 nexocomercial-srv sudo[24220]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/a2ensite 000-default.conf
+Dec 07 03:44:08 nexocomercial-srv sudo[24227]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl reload apache2
+Dec 07 13:41:07 nexocomercial-srv sudo[37937]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SELECT COUNT(*) FROM nexocomercial.clientes;'
+Dec 07 13:41:26 nexocomercial-srv sudo[38114]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl enable --now docker
+Dec 07 13:41:42 nexocomercial-srv sudo[38249]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install -y docker.io
+Dec 07 13:42:40 nexocomercial-srv sudo[39382]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/systemctl enable --now docker
+Dec 07 13:42:49 nexocomercial-srv sudo[39764]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/docker run hello-world
+Dec 07 13:43:41 nexocomercial-srv sudo[40322]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/usermod -aG docker kali
+Dec 07 13:45:04 nexocomercial-srv sudo[41295]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /srv/nexo/publico/index.html
+Dec 07 13:46:00 nexocomercial-srv sudo[41938]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /srv/nexo/publico/index.html
+Dec 07 13:48:04 nexocomercial-srv sudo[43304]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /srv/nexo/publico/index.html
+Dec 07 13:49:03 nexocomercial-srv sudo[44081]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /srv/nexo/publico/index.html
+Dec 07 13:49:03 nexocomercial-srv sudo[44085]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/chmod 644 /srv/nexo/publico/index.html
+Dec 07 13:51:18 nexocomercial-srv sudo[45195]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install -y ufw
+Dec 07 13:51:20 nexocomercial-srv sudo[45218]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw default deny incoming
+Dec 07 13:51:23 nexocomercial-srv sudo[45706]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw default allow outgoing
+Dec 07 13:51:26 nexocomercial-srv sudo[46190]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw allow 22/tcp
+Dec 07 13:51:26 nexocomercial-srv sudo[46221]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw allow 80/tcp
+Dec 07 13:51:27 nexocomercial-srv sudo[46276]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw allow 445/tcp
+Dec 07 13:51:27 nexocomercial-srv sudo[46307]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw allow 631/tcp
+Dec 07 13:51:27 nexocomercial-srv sudo[46338]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw allow 8080/tcp
+Dec 07 13:51:28 nexocomercial-srv sudo[46377]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw allow 8081/tcp
+Dec 07 13:51:28 nexocomercial-srv sudo[46408]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw enable
+Dec 07 13:51:29 nexocomercial-srv sudo[46518]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Dec 07 13:52:42 nexocomercial-srv sudo[47122]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw deny 3306/tcp
+Dec 07 13:52:42 nexocomercial-srv sudo[47153]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Dec 07 13:52:57 nexocomercial-srv sudo[47286]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SELECT COUNT(*) FROM nexocomercial.clientes;'
+Dec 07 13:53:47 nexocomercial-srv sudo[47700]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'DELETE FROM nexocomercial.clientes WHERE correo=\'prueba@nexo.mx\';'
+Dec 07 13:53:54 nexocomercial-srv sudo[47764]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw delete 3
+Dec 07 13:53:59 nexocomercial-srv sudo[47809]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Dec 07 13:54:38 nexocomercial-srv sudo[48139]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw delete 3
+Dec 07 13:54:49 nexocomercial-srv sudo[48280]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw --force delete 3
+Dec 07 13:54:58 nexocomercial-srv sudo[48390]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Dec 07 13:54:58 nexocomercial-srv sudo[48401]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw --force delete 9
+Dec 07 13:54:59 nexocomercial-srv sudo[48445]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Dec 07 13:55:27 nexocomercial-srv sudo[48678]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw allow 445/tcp
+Dec 07 13:55:33 nexocomercial-srv sudo[48767]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw --force delete 8
+Dec 07 13:55:33 nexocomercial-srv sudo[48803]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Dec 07 13:56:08 nexocomercial-srv sudo[49096]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw --force delete 8
+Dec 07 13:56:08 nexocomercial-srv sudo[49132]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Dec 07 13:56:49 nexocomercial-srv sudo[49497]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mkdir -p /srv/respaldos
+Dec 07 13:56:50 nexocomercial-srv sudo[49502]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tar -czf /srv/respaldos/archivos_2026-12-07.tar.gz /srv/nexo
+Dec 07 13:56:57 nexocomercial-srv sudo[49569]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/rm /srv/nexo/publico/index.html
+Dec 07 13:56:57 nexocomercial-srv sudo[49575]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tar -xzf /srv/respaldos/archivos_2026-12-07.tar.gz -C /
+Dec 07 13:57:03 nexocomercial-srv sudo[49639]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'DROP DATABASE nexocomercial;'
+Dec 07 13:57:04 nexocomercial-srv sudo[49643]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SHOW DATABASES LIKE \'nexo%\';'
+Dec 07 13:57:04 nexocomercial-srv sudo[49649]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SELECT COUNT(*) FROM nexocomercial.clientes;'
+Dec 07 13:57:52 nexocomercial-srv sudo[50041]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SHOW DATABASES LIKE \'nexo%\';'
+Dec 07 13:57:58 nexocomercial-srv sudo[50115]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb
+Dec 07 13:58:04 nexocomercial-srv sudo[50178]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SELECT COUNT(*) FROM nexocomercial.clientes;'
+Dec 07 13:58:12 nexocomercial-srv sudo[50248]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb-dump -u root nexocomercial
+Dec 07 13:58:12 nexocomercial-srv sudo[50250]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /srv/respaldos/nexocomercial_2026-12-07.sql
+Dec 07 13:58:24 nexocomercial-srv sudo[50356]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'DROP DATABASE nexocomercial;'
+Dec 07 13:58:24 nexocomercial-srv sudo[50360]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb
+Dec 07 13:58:24 nexocomercial-srv sudo[50365]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SELECT COUNT(*) FROM nexocomercial.clientes;'
+Dec 07 13:58:31 nexocomercial-srv sudo[50428]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'GRANT SELECT, INSERT, UPDATE ON nexocomercial.* TO \'app_nexo\'@\'localhost\'; GRANT SELECT ON nexocomercial.* TO \'consulta_nexo\'@\'localhost\'; FLUSH PRIVILEGES;'
+Dec 07 13:58:47 nexocomercial-srv sudo[50562]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'CREATE DATABASE IF NOT EXISTS nexocomercial;'
+Dec 07 13:58:47 nexocomercial-srv sudo[50566]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb nexocomercial
+Dec 07 13:58:48 nexocomercial-srv sudo[50571]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SELECT COUNT(*) FROM nexocomercial.clientes;'
+Dec 07 13:58:54 nexocomercial-srv sudo[50625]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'GRANT SELECT, INSERT, UPDATE ON nexocomercial.* TO \'app_nexo\'@\'localhost\'; GRANT SELECT ON nexocomercial.* TO \'consulta_nexo\'@\'localhost\'; FLUSH PRIVILEGES;'
+Dec 07 13:59:01 nexocomercial-srv sudo[50687]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb-dump -u root --databases nexocomercial
+Dec 07 13:59:01 nexocomercial-srv sudo[50689]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tee /srv/respaldos/nexocomercial_2026-12-07.sql
+Dec 07 13:59:22 nexocomercial-srv sudo[50874]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'DROP DATABASE nexocomercial;'
+Dec 07 13:59:22 nexocomercial-srv sudo[50878]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb
+Dec 07 13:59:22 nexocomercial-srv sudo[50883]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SELECT COUNT(*) FROM nexocomercial.clientes;'
+Dec 07 14:35:40 nexocomercial-srv sudo[53834]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/ss -tlnp
+Dec 07 15:04:28 nexocomercial-srv sudo[65665]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/smbpasswd -a ana.ventas
+Dec 07 15:43:13 nexocomercial-srv sudo[82534]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Dec 07 15:43:13 nexocomercial-srv sudo[82571]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Dec 07 15:43:14 nexocomercial-srv sudo[82604]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SHOW DATABASES;'
+Dec 07 15:43:14 nexocomercial-srv sudo[82617]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/mariadb nexocomercial -e 'SELECT * FROM clientes;'
+Dec 07 15:43:14 nexocomercial-srv sudo[82621]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/mariadb -u consulta_nexo -p*** -e 'DELETE FROM clientes WHERE id=1;'
+Dec 07 15:43:14 nexocomercial-srv sudo[82625]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/ls -lh /srv/respaldos/
+Dec 07 15:43:14 nexocomercial-srv sudo[82632]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/ls /srv/respaldos/archivos_2026-12-07.tar.gz
+Dec 07 15:43:14 nexocomercial-srv sudo[82629]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/tar -tzf /srv/respaldos/archivos_2026-12-07.tar.gz
+Dec 07 15:46:42 nexocomercial-srv sudo[84351]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Dec 07 15:46:47 nexocomercial-srv sudo[84405]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/apt install gnome-screenshot
+Dec 07 15:47:49 nexocomercial-srv sudo[84965]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Dec 07 15:49:49 nexocomercial-srv sudo[86013]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/mariadb -e 'SHOW DATABASES;'
+Dec 07 15:50:17 nexocomercial-srv sudo[86266]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/mariadb nexocomercial -e 'SELECT * FROM clientes;'
+Dec 07 15:53:23 nexocomercial-srv sudo[87080]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/mariadb -u consulta_nexo -p -e 'DELETE FROM clientes WHERE id=1;'
+Dec 07 15:56:43 nexocomercial-srv sudo[88362]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/ls -lh /srv/respaldos/
+Dec 07 15:57:31 nexocomercial-srv sudo[88779]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/ls /srv/respaldos/archivos_2026-12-07.tar.gz
+Dec 07 15:57:31 nexocomercial-srv sudo[88776]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/tar -tzf /srv/respaldos/archivos_2026-12-07.tar.gz
+Dec 07 16:03:43 nexocomercial-srv sudo[91824]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/apt install -y gnome-screenshot
+Dec 07 16:11:02 nexocomercial-srv sudo[95264]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 07 16:11:19 nexocomercial-srv sudo[95431]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/apt install -y postfix dovecot-imapd dovecot-pop3d mailutils
+Dec 07 16:12:13 nexocomercial-srv sudo[99231]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /usr/sbin/nologin ana.ventas
+Dec 07 16:12:13 nexocomercial-srv sudo[99235]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/passwd ana.ventas
+Dec 07 16:12:17 nexocomercial-srv sudo[99274]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /usr/sbin/nologin carlos.almacen
+Dec 07 16:12:17 nexocomercial-srv sudo[99282]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/passwd carlos.almacen
+Dec 07 16:12:31 nexocomercial-srv sudo[99403]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/nano /etc/postfix/main.cf
+Dec 07 16:13:53 nexocomercial-srv sudo[100067]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/nano /etc/postfix/main.cf
+Dec 07 16:14:24 nexocomercial-srv sudo[100324]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/systemctl restart postfix
+Dec 07 16:14:25 nexocomercial-srv sudo[100503]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/systemctl status postfix
+Dec 07 16:14:42 nexocomercial-srv sudo[100638]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/nano /etc/dovecot/conf.d/10-mail.conf
+Dec 07 16:17:50 nexocomercial-srv sudo[102233]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/nano /etc/dovecot/conf.d/10-auth.conf
+Dec 07 16:18:58 nexocomercial-srv sudo[102786]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/systemctl restart postfix dovecot
+Dec 07 16:19:06 nexocomercial-srv sudo[102994]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/doveadm auth test ana.ventas
+Dec 07 16:20:04 nexocomercial-srv sudo[103475]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/doveconf -n
+Dec 07 16:21:48 nexocomercial-srv sudo[104350]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/journalctl -u dovecot -n 30 --no-pager
+Dec 07 16:22:06 nexocomercial-srv sudo[104505]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/apt install --reinstall -y dovecot-core
+Dec 07 16:22:24 nexocomercial-srv sudo[106758]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/systemctl restart dovecot
+Dec 07 16:23:25 nexocomercial-srv sudo[107262]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 07 16:23:28 nexocomercial-srv sudo[107311]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/apt install -y virtualbox-guest-x11 virtualbox-guest-utils
+Dec 07 16:23:38 nexocomercial-srv sudo[107681]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/bin/apt install -y open-vm-tools open-vm-tools-desktop
+Dec 07 16:23:54 nexocomercial-srv sudo[108347]:     kali : TTY=pts/0 ; PWD=/home/kali/nexocomercial ; USER=root ; COMMAND=/usr/sbin/reboot
+Dec 07 16:27:02 nexocomercial-srv sudo[3001]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl --since '2026-12-07 00:00'
+Dec 07 16:27:22 nexocomercial-srv sudo[3258]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/cat /root/.bash_history
+Dec 07 16:27:51 nexocomercial-srv sudo[3491]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/cat /root/.bash_history
+Dec 07 16:31:31 nexocomercial-srv sudo[5409]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/apt install --reinstall -y kali-defaults
+Dec 07 16:32:48 nexocomercial-srv sudo[6268]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/wc -l /root/.bash_history
+Dec 07 16:32:48 nexocomercial-srv sudo[6272]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/tail -30 /root/.bash_history
+Dec 07 16:32:58 nexocomercial-srv sudo[6348]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl --since '2026-12-07 00:00'
+Dec 07 16:33:54 nexocomercial-srv sudo[6794]:     kali : TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/journalctl --since '2026-12-07 00:00'
