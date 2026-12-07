@@ -1,0 +1,102 @@
+===== P01: HOSTNAME =====
+ Static hostname: nexocomercial-srv
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: b69758c0cad3481e967dcad827001d56
+         Boot ID: c4ecf641547549f9b45b3598435b78c4
+  Virtualization: oracle
+Operating System: Kali GNU/Linux Rolling
+          Kernel: Linux 6.16.8+kali-amd64
+    Architecture: x86-64
+ Hardware Vendor: innotek GmbH
+  Hardware Model: VirtualBox
+Hardware Version: 1.2
+Firmware Version: VirtualBox
+   Firmware Date: Fri 2006-12-01
+    Firmware Age: 20y 6d
+===== P01: RED =====
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             UP             192.168.56.102/24 fe80::c881:e409:4467:9119/64 
+eth1             UP             10.0.3.15/24 fd17:625c:f037:3:196a:6cfd:91df:b8a5/64 fe80::4c24:a24f:bd44:d3f8/64 
+docker0          UP             172.17.0.1/16 fe80::5816:31ff:fedd:284e/64 
+vethed370cf@if2  UP             fe80::a07c:a3ff:fe33:1354/64 
+veth0e9555e@if2  UP             fe80::c011:1bff:feee:5801/64 
+===== P07: FIREWALL =====
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 22/tcp                     ALLOW IN    192.168.56.0/24            # SSH solo subred admin
+[ 2] 80/tcp                     ALLOW IN    Anywhere                  
+[ 3] 631/tcp                    ALLOW IN    Anywhere                  
+[ 4] 8080/tcp                   ALLOW IN    Anywhere                  
+[ 5] 8081/tcp                   ALLOW IN    Anywhere                  
+[ 6] 3306/tcp                   DENY IN     Anywhere                  
+[ 7] 445/tcp                    ALLOW IN    Anywhere                  
+[ 8] 631/tcp (v6)               ALLOW IN    Anywhere (v6)             
+[ 9] 8080/tcp (v6)              ALLOW IN    Anywhere (v6)             
+[10] 8081/tcp (v6)              ALLOW IN    Anywhere (v6)             
+[11] 3306/tcp (v6)              DENY IN     Anywhere (v6)             
+[12] 445/tcp (v6)               ALLOW IN    Anywhere (v6)             
+
+===== P07: POLITICA =====
+Status: active
+Logging: on (medium)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    192.168.56.0/24            # SSH solo subred admin
+80/tcp                     ALLOW IN    Anywhere                  
+631/tcp                    ALLOW IN    Anywhere                  
+8080/tcp                   ALLOW IN    Anywhere                  
+8081/tcp                   ALLOW IN    Anywhere                  
+3306/tcp                   DENY IN     Anywhere                  
+445/tcp                    ALLOW IN    Anywhere                  
+631/tcp (v6)               ALLOW IN    Anywhere (v6)             
+8080/tcp (v6)              ALLOW IN    Anywhere (v6)             
+8081/tcp (v6)              ALLOW IN    Anywhere (v6)             
+3306/tcp (v6)              DENY IN     Anywhere (v6)             
+445/tcp (v6)               ALLOW IN    Anywhere (v6)             
+
+===== SERVICIOS =====
+active
+active
+active
+active
+===== P09: DOCKER =====
+CONTAINER ID   IMAGE          COMMAND                  CREATED       STATUS       PORTS                                     NAMES
+24d8ad7e74eb   nginx:alpine   "/docker-entrypoint.…"   2 hours ago   Up 2 hours   0.0.0.0:8081->80/tcp, [::]:8081->80/tcp   web_persistente
+0923abc2379c   nginx:alpine   "/docker-entrypoint.…"   2 hours ago   Up 2 hours   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   web_nexo
+===== P09: CONTENEDOR =====
+HTTP/1.1 200 OK
+Server: nginx/1.31.10
+Date: Mon, 07 Dec 2026 21:43:14 GMT
+===== P05: BASE =====
+Database
+information_schema
+mysql
+nexocomercial
+performance_schema
+sys
+===== P05: DATOS =====
+id	nombre	correo	ciudad	creado_en
+1	Ana Torres	ana@nexo.mx	Aguascalientes	2026-12-07 13:57:58
+2	Luis Ramos	luis@nexo.mx	Leon	2026-12-07 13:57:58
+3	Marta Diaz	marta@nexo.mx	Queretaro	2026-12-07 13:57:58
+===== P05: DENEGACION =====
+ERROR 1045 (28000): Access denied for user 'consulta_nexo'@'localhost' (using password: YES)
+===== P08: RESPALDOS =====
+total 8.0K
+-rw-r--r-- 1 root root  393 Dec  7 13:56 archivos_2026-12-07.tar.gz
+-rw-r--r-- 1 root root 3.8K Dec  7 13:59 nexocomercial_2026-12-07.sql
+===== P08: CONTENIDO =====
+srv/nexo/
+srv/nexo/ventas/
+srv/nexo/ventas/prueba_ana/
+srv/nexo/direccion/
+srv/nexo/publico/
+srv/nexo/publico/index.html
+srv/nexo/almacen/
+srv/nexo/almacen/prueba_luis/
